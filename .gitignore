@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration
+.env
+.env.*
+kaggle.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/baselines/*
+!models/baselines/.gitkeep
+models/transformers/*
+!models/transformers/.gitkeep
+
+# Experiment tracking
+runs/
+wandb/
+mlruns/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

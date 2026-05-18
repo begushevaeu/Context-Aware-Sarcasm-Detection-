@@ -1,0 +1,37 @@
+{
+  "rows": 1010826,
+  "columns": 10,
+  "column_names": [
+    "label",
+    "comment",
+    "author",
+    "subreddit",
+    "score",
+    "ups",
+    "downs",
+    "date",
+    "created_utc",
+    "parent_comment"
+  ],
+  "analysis_columns": [
+    "label",
+    "comment",
+    "author",
+    "subreddit",
+    "score",
+    "ups",
+    "downs",
+    "date",
+    "created_utc",
+    "parent_comment",
+    "comment_char_length",
+    "comment_word_count",
+    "parent_comment_char_length",
+    "parent_comment_word_count"
+  ],
+  "duplicate_rows": 28,
+  "average_comment_char_length": 56.68931843858389,
+  "average_comment_word_count": 10.460898314843504,
+  "average_parent_comment_char_length": 133.35310923937453,
+  "average_parent_comment_word_count": 24.386739161833987
+}

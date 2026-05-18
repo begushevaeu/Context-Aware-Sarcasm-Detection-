@@ -1,0 +1,34 @@
+project:
+  name: context-aware-sarcasm-detection
+  random_seed: 42
+
+paths:
+  raw_data: data/raw/train-balanced-sarcasm.csv
+  processed_dir: data/processed
+  figures_dir: reports/figures
+  tables_dir: reports/tables
+  baseline_model_dir: models/baselines
+  transformer_model_dir: models/transformers
+
+data:
+  text_column: comment
+  label_column: label
+  parent_column: parent_comment
+  subreddit_column: subreddit
+  validation_size: 0.1
+  test_size: 0.1
+
+preprocessing:
+  pipeline: minimal
+
+model:
+  family: baseline
+  name: tfidf_logreg
+
+training:
+  max_features: 50000
+  ngram_range: [1, 2]
+  class_weight: balanced
+
+evaluation:
+  positive_label: 1
