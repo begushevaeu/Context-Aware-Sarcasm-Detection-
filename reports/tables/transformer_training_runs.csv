@@ -1,0 +1,4 @@
+preprocessing_pipeline,model,run_name,train_rows,validation_rows,test_rows,learning_rate,batch_size,eval_batch_size,max_sequence_length,epochs,max_steps,mixed_precision,device,training_time_seconds,output_dir,gpu_memory_allocated_mb,gpu_memory_reserved_mb
+minimal,bert-base-uncased,minimal_bert_base_uncased,32,16,16,2e-05,4,8,128,3.0,1,False,cpu,4.466705599999841,models\transformers\minimal_bert_base_uncased,,
+minimal,roberta-base,minimal_roberta_base,32,16,16,2e-05,4,8,128,3.0,1,False,cpu,4.870100600001024,models\transformers\minimal_roberta_base,,
+minimal,microsoft/deberta-v3-small,minimal_microsoft__deberta_v3_small,32,16,16,2e-05,4,8,128,3.0,1,False,cpu,5.381884999998874,models\transformers\minimal_microsoft__deberta_v3_small,,

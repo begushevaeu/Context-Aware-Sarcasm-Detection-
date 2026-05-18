@@ -20,6 +20,8 @@ data:
 
 preprocessing:
   pipeline: minimal
+  minimal_dir: data/processed/minimal
+  aggressive_dir: data/processed/aggressive
 
 model:
   family: baseline
@@ -29,6 +31,20 @@ training:
   max_features: 50000
   ngram_range: [1, 2]
   class_weight: balanced
+  baseline_models:
+    - tfidf_logreg
+    - tfidf_linear_svm
+  tuning_sample_size: 100000
+  cv_folds: 3
+  transformer_models:
+    - bert-base-uncased
+    - roberta-base
+    - microsoft/deberta-v3-small
+  transformer_learning_rate: 0.00002
+  transformer_epochs: 3
+  transformer_batch_size: 8
+  transformer_max_sequence_length: 128
+  transformer_early_stopping_patience: 2
 
 evaluation:
   positive_label: 1

@@ -62,3 +62,44 @@ python -m src.data.step1_eda
 ```
 
 The pipeline saves raw Kaggle files to `data/raw/`, train/validation/test splits to `data/processed/`, figures to `reports/figures/`, and summary tables to `reports/tables/`.
+
+## Text Preprocessing
+
+Run the Step 2 preprocessing pipeline:
+
+```bash
+python -m src.preprocessing.step2_preprocess
+```
+
+This creates two local processed dataset variants:
+
+- `data/processed/minimal/`: lowercase conversion and URL removal.
+- `data/processed/aggressive/`: lowercase conversion, URL removal, punctuation removal, stopword removal, and WordNet lemmatization.
+
+The pipeline also saves preprocessing comparison tables to `reports/tables/` and a word-count comparison plot to `reports/figures/`.
+
+## Classical Baselines
+
+Run the Step 3 baseline training pipeline:
+
+```bash
+python -m src.training.step3_baselines
+```
+
+This trains TF-IDF + Logistic Regression and TF-IDF + Linear SVM baselines for both preprocessing variants. GridSearchCV tunes classifier regularization on a stratified subset of the training split, then the best estimator is refit on the full training split and evaluated on validation and test data.
+
+## Transformer Models
+
+Run the Step 4 transformer fine-tuning pipeline:
+
+```bash
+python -m src.training.step4_transformers
+```
+
+By default, the pipeline fine-tunes `bert-base-uncased`, `roberta-base`, and `microsoft/deberta-v3-small` on the minimal preprocessing split. It uses HuggingFace Trainer, validation F1 for best-checkpoint selection, early stopping, mixed precision when CUDA is available, and saves metrics and plots to `reports/`.
+
+For a quick CPU smoke run:
+
+```bash
+python -m src.training.step4_transformers --models bert-base-uncased --max-train-samples 64 --max-eval-samples 32 --max-test-samples 32 --max-steps 2 --eval-steps 1 --logging-steps 1
+```

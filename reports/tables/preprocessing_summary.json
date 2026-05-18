@@ -1,0 +1,21 @@
+{
+  "pipelines": {
+    "minimal": [
+      "lowercase conversion",
+      "URL removal"
+    ],
+    "aggressive": [
+      "lowercase conversion",
+      "URL removal",
+      "punctuation removal",
+      "English stopword removal",
+      "WordNet lemmatization"
+    ]
+  },
+  "train_comment_avg_words": {
+    "minimal": 10.455124558504902,
+    "aggressive": 5.5061759846453695
+  },
+  "train_comment_aggressive_word_retention_ratio": 0.5266482190006229,
+  "train_parent_aggressive_word_retention_ratio": 0.5201741279677018
+}

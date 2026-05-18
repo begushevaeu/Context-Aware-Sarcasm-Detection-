@@ -1,0 +1,46 @@
+[
+  {
+    "preprocessing_pipeline": "minimal",
+    "model": "tfidf_logreg",
+    "split": "test",
+    "rows": 101078,
+    "accuracy": 0.7224816478363244,
+    "precision": 0.7403480268502287,
+    "recall": 0.6852800918139185,
+    "f1": 0.7117505009505215,
+    "roc_auc": 0.7946592734530931
+  },
+  {
+    "preprocessing_pipeline": "minimal",
+    "model": "tfidf_linear_svm",
+    "split": "test",
+    "rows": 101078,
+    "accuracy": 0.7178119867824848,
+    "precision": 0.7342413279421154,
+    "recall": 0.6827077190968993,
+    "f1": 0.707537399899515,
+    "roc_auc": 0.7900734753608829
+  },
+  {
+    "preprocessing_pipeline": "aggressive",
+    "model": "tfidf_logreg",
+    "split": "test",
+    "rows": 101078,
+    "accuracy": 0.6859949741783573,
+    "precision": 0.7026782248673826,
+    "recall": 0.6447949027445238,
+    "f1": 0.6724933186119223,
+    "roc_auc": 0.7514045480265166
+  },
+  {
+    "preprocessing_pipeline": "aggressive",
+    "model": "tfidf_linear_svm",
+    "split": "test",
+    "rows": 101078,
+    "accuracy": 0.6812362729773046,
+    "precision": 0.6966398282340311,
+    "recall": 0.6420246552031185,
+    "f1": 0.6682181398797264,
+    "roc_auc": 0.7456123203514345
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "preprocessing_pipeline": "minimal",
+    "model": "microsoft/deberta-v3-small",
+    "split": "test",
+    "loss": 0.7002139091491699,
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "roc_auc": 0.671875,
+    "runtime": 0.409,
+    "samples_per_second": 39.118,
+    "steps_per_second": 4.89
+  },
+  {
+    "preprocessing_pipeline": "minimal",
+    "model": "roberta-base",
+    "split": "test",
+    "loss": 0.6985615491867065,
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "roc_auc": 0.265625,
+    "runtime": 0.4971,
+    "samples_per_second": 32.189,
+    "steps_per_second": 4.024
+  },
+  {
+    "preprocessing_pipeline": "minimal",
+    "model": "bert-base-uncased",
+    "split": "test",
+    "loss": 0.6918610334396362,
+    "accuracy": 0.5625,
+    "precision": 0.6666666666666666,
+    "recall": 0.25,
+    "f1": 0.3636363636363636,
+    "roc_auc": 0.390625,
+    "runtime": 0.5271,
+    "samples_per_second": 30.357,
+    "steps_per_second": 3.795
+  }
+]
